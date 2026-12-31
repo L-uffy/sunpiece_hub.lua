@@ -3,7 +3,7 @@
 -- >>> EDIT ONLY THESE TWO URLS BEFORE OBFUSCATING <<<
 local KEY_SYSTEM = {
     Enabled = true,
-    KeyURL = "YOUR_GITHUB_RAW_KEY_TXT_URL",       -- Raw GitHub URL to your key.txt file
+    KeyURL = "https://raw.githubusercontent.com/L-uffy/sunpiece_hub.lua/refs/heads/main/key.txt",       -- Raw GitHub URL to your key.txt file
     GetKeyLink = "https://direct-link.net/2722732/vtaMdJzWkYZV", -- Your Linkvertise Text post containing the key
     SaveFile = "EPHS_SunPieceHub_v5_Key.txt",
     Note = "Complete the Linkvertise step to get today's key.",
